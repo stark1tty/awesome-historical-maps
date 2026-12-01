@@ -272,6 +272,7 @@
 #### Mediterranean
 
 - [Ancient World Mapping Center](http://awmc.unc.edu/wordpress/about/) - Continues the work of the Classical Atlas Project that produced the Barrington Atlas of the Greek and Roman World, refining the geographic dataset for the ancient Mediterranean world.
+- [Kitchener's Survey of Cyprus, 1882, Name by Name (Ancient Cyprus)](https://www.ancientcyprus.com/projects/kitchener-map) - All 2,829 names on Kitchener's fifteen one-inch sheets of Cyprus, each read twice and matched to today's names, the 1881 census and older spellings, with a place lookup and CSV/GeoJSON downloads (CC BY-NC 4.0).
 
 #### Northern Europe
 
