@@ -477,6 +477,7 @@
 - [MapReader](https://github.com/Living-with-machines/MapReader) - End-to-end computer vision pipeline for exploring and analyzing images at scale, developed to analyze large collections of historical maps.
 - [desCartes](https://github.com/docuracy/desCartes) - Recognises roads on old maps and converts them to vector lines for GIS applications and historical transport network analysis.
 - [Allmaps](https://allmaps.org/) - Curating, georeferencing and exploring for IIIF maps across libraries, archives and museums worldwide.
+- - [Historic Aerial View](https://historicaerialview.com/) - Browser-based viewer combining official historic aerial photo archives (New York City 1924 onwards, Berlin 1928, Seattle 1936, Sydney 1943, Japan 1945 and others) with NASA Landsat annual composites (1984–2000) and Esri World Imagery Wayback (2014–2026), with curtain comparison between two dates.
 
 ### Search Tools
 
