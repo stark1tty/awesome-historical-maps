@@ -209,6 +209,7 @@
 - [Denmark: Royal Library and Copenhagen University Library Kort & Atlas](http://www.kb.dk/maps/kortsa/2012/jul/kortatlas/en/) - Images from the Map & Atlas collection covering all parts of the world with a strong focus on northern Europe.
 - [Euratlas Historical Maps of Europe](http://www.euratlas.com/cartogra/) - Gallery of enlargeable high-resolution 19th-century maps covering Germany, Greece, and other European countries, including John Rocque's wall map of European postal routes.
 - [Russian Military Topographic Map Collection (Indiana University)](http://webapp1.dlib.indiana.edu/images/splash.htm?scope=images/VAC9619) - Over 1,000 scanned Russian military topographic maps of Europe dated 1883-1947, from Indiana University Libraries.
+- [The Tree of Europe](https://www.treeofeurope.eu/en) - Interactive political map of Europe for every year from 1200 to 1800, linked to a genealogy of 3,200+ rulers and nobles and 1,000+ territories with their successions. English and Spanish.
 
 #### Central Europe
 
