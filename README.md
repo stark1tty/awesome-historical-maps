@@ -91,6 +91,7 @@
 ### World
 
 - [Open Historical Map](https://www.openhistoricalmap.org/) - Collaborative project to build a free, editable map of the world's history.
+- [Pastlas](https://pastlas.com/) - Interactive historical world atlas pairing year-by-year Cliopatria borders and an OpenHistoricalMap overlay with Wikidata ruler/event timelines and downloadable CC BY 4.0 SVG maps.
 - [The Pelagios Network](https://pelagios.org/) - Long-running initiative that links information online through common references to places, connecting researchers, scientists and curators to link and explore the history of places.
 - [World Historical Atlas](http://x768.com/w/twha.en) - World map which shows change of countries from the ancient time to the present time. [Patched version here.](https://github.com/kaorahi/patched-historical-atlas)
 - [Historia Cartarum](https://historiacartarum.org/) - Website of Dr. John Wyatt Greenlee (Cornell University), providing resources, links and information about medieval maps.
