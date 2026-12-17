@@ -155,6 +155,7 @@
 - [Maps of China, Late Qing Dynasty - 1949 (HKUST)](https://lbezone.ust.hk/rse/maps-of-china) - 135 high-resolution maps of China (1894-1949) from Hong Kong University of Science and Technology.
 - [Digitised Chinese Mega-Maps (Leiden University)](https://www.library.universiteitleiden.nl/news/2022/06/digitised-chinese-mega-maps-now-available-in-open-access) - Three monumental Chinese cartographic wall maps now available in open access via Leiden University Library.
 - [Virtual Shanghai](http://www.virtualshanghai.net/) - Searchable collection of 487 historical maps and images of Shanghai, focusing on the city's urban spatial development over time.
+- [Port Arthur & Dalny](https://historyofdalian.com/en/karta/) - Historical plans of Dalian and Port Arthur with modern map overlays, including V. Sakharov's early plan of Dalny.
 - [Hong Kong Maritime Museum (Google Arts & Culture)](https://artsandculture.google.com/partner/hk-maritime-museum) - Over 2,000 map items from the Hong Kong Maritime Museum's collection, browsable via Google Arts & Culture.
 
 ##### Japan
