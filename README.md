@@ -477,6 +477,7 @@
 - [MapReader](https://github.com/Living-with-machines/MapReader) - End-to-end computer vision pipeline for exploring and analyzing images at scale, developed to analyze large collections of historical maps.
 - [desCartes](https://github.com/docuracy/desCartes) - Recognises roads on old maps and converts them to vector lines for GIS applications and historical transport network analysis.
 - [Allmaps](https://allmaps.org/) - Curating, georeferencing and exploring for IIIF maps across libraries, archives and museums worldwide.
+- [Mapdex](https://mapdex.ai/georeference) - Web service that georeferences scanned historical maps and plans, with a manual check step and GeoTIFF, KMZ or GeoPDF export.
 
 ### Search Tools
 
