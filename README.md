@@ -407,6 +407,7 @@
 ##### New York
 
 - [The NYC Space/Time Directory](https://spacetime.nypl.org/) - Digital time-travel service for New York City from the New York Public Library, using historical maps and collections rich in geospatial data.
+- [Brownstone Atlas](https://brownstoneatlas.com/) - Seamless 20.7-gigapixel atlas stitching 4,084 historical 1901-1919 Sanborn Fire Insurance maps from NYPL and the Library of Congress across all five New York City boroughs.
 
 #### Canada
 
