@@ -519,6 +519,8 @@
 - [mapschool](https://mapschool.io/) - Free introduction to geo, covering general geospatial terms, techniques and more.
 - [Cartography Portal on Wikipedia](https://en.wikipedia.org/wiki/Category:Cartography) - Wikipedia's portal for cartography-related articles.
 
+- [Masonic Atlas](https://masonicatlas.org) - Interactive globe and maps of 14,390 Masonic lodge and place listings worldwide, including historic lodge buildings, with a profile for every place.
+
 ### Useful Awesome Lists
 
 #### Digital Humanities
