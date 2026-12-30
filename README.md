@@ -114,6 +114,7 @@
 - [Biblioteca Estense Universitaria Digital Library (Modena)](https://edl.beniculturali.it/media/ricercadl?seltip=950) - Italian national collection of 606 high-resolution zoomable maps including celebrated medieval and Renaissance cartographic items.
 - [Newberry Library: Hermon Dunlap Smith Center for the History of Cartography](http://www.newberry.org/hermon-dunlap-smith-center-history-cartography) - One of North America's most significant historical map collections, with research resources covering world cartographic history.
 - [Wenceslaus Hollar Digital Collection (University of Toronto)](https://link.library.utoronto.ca/hollar/) - Over 2,500 prints by Wenceslaus Hollar (1607-1677) including maps, city views, and topographical prints with global coverage.
+- [World History Atlas](https://sarthakbhople01-sys.github.io/history-atlas/) - Click or search a country on a world map to read its history, sourced from Wikipedia.
 
 #### Maritime
 
