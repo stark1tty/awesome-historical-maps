@@ -90,6 +90,7 @@
 
 ### World
 
+- [Atlas Anatolia](https://atlasanatolia.com/) - Interactive archaeological world atlas covering 310 excavated ancient sites across 67 countries (10,500 BCE to 1550 CE) with regional historical maps, evidence-rated dossiers, and CC BY-SA 4.0 GeoJSON/CSV exports.
 - [Open Historical Map](https://www.openhistoricalmap.org/) - Collaborative project to build a free, editable map of the world's history.
 - [Pastlas](https://pastlas.com/) - Interactive historical world atlas pairing year-by-year Cliopatria borders and an OpenHistoricalMap overlay with Wikidata ruler/event timelines and downloadable CC BY 4.0 SVG maps.
 - [The Pelagios Network](https://pelagios.org/) - Long-running initiative that links information online through common references to places, connecting researchers, scientists and curators to link and explore the history of places.
